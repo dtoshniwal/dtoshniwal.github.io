@@ -76,12 +76,11 @@ D. Cabanas, D. Toshniwal and R. Vazquez.<br>
 F. Patrizi and D. Toshniwal.<br>
 [arXiv:2106.10470 (math.NA)](https://arxiv.org/abs/2106.10470)
 
+<h3 align="center">Published/Accepted</h3>
+
 * <i>Decoupled structure-preserving discretization of incompressible MHD equations with general boundary conditions.</i><br>
 Y. Zhang, A. Palha, A. Brugnoli, D. Toshniwal and M. Gerritsma.<br>
-[arXiv:2410.23973 (math.NA)](https://arxiv.org/abs/2410.23973)
-
-
-<h3 align="center">Published/Accepted</h3>
+International Journal for Numerical Methods in Fluids (accepted), 2026. [arXiv:2410.23973 (math.NA)](https://arxiv.org/abs/2410.23973)
 
 * <i>Weakly-C<sup>1</sup> solutions to the biharmonic problem on multi-patch domains.</i><br>
 J. Dekker, A. Palha and D. Toshniwal.<br>
