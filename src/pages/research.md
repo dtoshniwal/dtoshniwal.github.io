@@ -60,6 +60,10 @@ Some open projects can be found on [this list on Kees Vuik's webpage](https://di
 
 <h3 align="center">Preprints</h3>
 
+* <i>Locally refinable discrete BGG spline complexes.</i><br>
+D. Cabanas and D. Toshniwal.<br>
+[arXiv:2612.15234 (math)](https://arxiv.org/abs/2612.15234)
+
 * <i>A stable discretization for periodic solutions of the three-dimensional linear shallow water equations.</i><br>
 C.R. van Ooijen, Y.M. Dijkstra, H.M. Schuttelaars and D. Toshniwal.
 
