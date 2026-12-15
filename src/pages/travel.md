@@ -24,6 +24,10 @@ X. Wei, T. Takacs, D. Toshniwal, Y.J. Zhang, H. Speleers, C. Manni, J. Peters
 
 <h2 class="message" align="center">Conferences and workshops (2017 onwards)</h2>
 
+International Conference on Isogeometric Analysis, Florence, September 2027
+
+International Congress on Industrial and Applied Mathematics, Den Haag, July 2027
+
 Oberwolfach Workshop: Structure-preserving Methods for Computational Geometric Mechanics, Oberwolfach, April 2027
 
 Curves and Surfaces, Malo, June 2026

@@ -11,12 +11,13 @@ Earlier this year I got introduced to [Observable](http://observablehq.com/), a 
 I ended up filling up the notebook so that it can also serve as a gentle, gentle introduction to interactive design using smooth splines. If you have the time, [check it out here](https://observablehq.com/@dtoshniwal/interactive-design-with-smooth-splines).
 You can also play around with one of the interactive graphics here (the graphic may take a few seconds to load):
 
-<div id="observablehq-94ef5caf"></div>
-<script type="module">
-import {Runtime, Inspector} from "https://cdn.jsdelivr.net/npm/@observablehq/runtime@4/dist/runtime.js";
-import define from "https://api.observablehq.com/@dtoshniwal/interactive-design-with-smooth-splines.js?v=3";
-const inspect = Inspector.into("#observablehq-94ef5caf");
-(new Runtime).module(define, name => name === "graphic" ? inspect() : undefined);
-</script>
+<iframe
+  src="/embeds/spline-editor.html"
+  title="Interactive spline editor"
+  sandbox="allow-scripts"
+  referrerpolicy="no-referrer"
+  loading="lazy"
+  style="width:100%;height:600px;border:0"
+></iframe>
 
 All in all, happy with what the platform can do; time permitting, future posts will dive deeper into splines or their applications!

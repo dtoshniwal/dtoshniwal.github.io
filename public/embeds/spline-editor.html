@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive spline editor</title>
+<style>body { margin: 0; font-family: system-ui, sans-serif; } svg, canvas { max-width: 100%; }</style>
+</head>
+<body>
+<div id="observablehq-94ef5caf"></div>
+<script type="module">
+import define from "https://api.observablehq.com/@dtoshniwal/interactive-design-with-smooth-splines.js?v=3";
+import {Inspector, Runtime } from "https://cdn.jsdelivr.net/npm/@observablehq/runtime@4/dist/runtime.js";
+
+const inspect = Inspector.into("#observablehq-94ef5caf");
+(new Runtime).module(define, name => name === "graphic" ? inspect() : undefined);
+</script>
+</body>
+</html>

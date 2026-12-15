@@ -3,7 +3,8 @@ layout: ../layouts/Page.astro
 title: About
 ---
 <h2 class="message" align="center">Professional Experience</h2><br>
-<span style="font-weight:bold">Assistant Professor</span>, June 2019 - present<br>
+<span style="font-weight:bold">Associate Professor</span>, December 2026 - present<br>
+Assistant Professor, June 2019 - November 2026<br>
 Numerical Analysis, Delft Institute of Applied Mathematics<br>
 Delft University of Technology, The Netherlands<br><br>
 

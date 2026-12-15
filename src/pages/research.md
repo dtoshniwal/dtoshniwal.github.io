@@ -82,18 +82,18 @@ F. Patrizi and D. Toshniwal.<br>
 
 <h3 align="center">Published/Accepted</h3>
 
-* <i>Decoupled structure-preserving discretization of incompressible MHD equations with general boundary conditions.</i><br>
-Y. Zhang, A. Palha, A. Brugnoli, D. Toshniwal and M. Gerritsma.<br>
-International Journal for Numerical Methods in Fluids (accepted), 2026. [arXiv:2410.23973 (math.NA)](https://arxiv.org/abs/2410.23973)
-
 * <i>Weakly-C<sup>1</sup> solutions to the biharmonic problem on multi-patch domains.</i><br>
 J. Dekker, A. Palha and D. Toshniwal.<br>
-Journal of Computational and Applied Mathematics, Article 118179, 2026.
+Journal of Computational and Applied Mathematics, 494, Article 118179, 2027.
 [paper (open access)](https://doi.org/10.1016/j.cam.2026.118179)
+
+* <i>Decoupled structure-preserving discretization of incompressible MHD equations with general boundary conditions.</i><br>
+Y. Zhang, A. Palha, A. Brugnoli, D. Toshniwal and M. Gerritsma.<br>
+International Journal for Numerical Methods in Fluids (accepted), 2026. [paper](https://doi.org/10.1002/fld.70118) [arXiv:2410.23973 (math.NA)](https://arxiv.org/abs/2410.23973)
 
 * <i>Isogeometric discrete differential forms with Tchebycheffian B-splines.</i><br>
 C. Manni, H. Speleers and D. Toshniwal.<br>
-Journal of Computational Physics, Article 115195, 2026.
+Journal of Computational Physics, 566, Article 115195, 2026.
 [paper (open access)](https://doi.org/10.1016/j.jcp.2026.115195)
 
 * <i>Structure-preserving variational multiscale stabilization for the incompressible Navier-Stokes equations.</i><br>
