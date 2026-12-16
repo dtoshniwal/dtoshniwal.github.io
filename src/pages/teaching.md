@@ -5,6 +5,11 @@ title: Teaching
 <h2 class="message" align="center">Delft University of Technology</h2>
 
 
+<span style="font-weight:bold">2026-2027</span>
+* Calculus
+* Numerical Maths
+* Applied Finite Elements
+
 <span style="font-weight:bold">2025-2026</span>
 * Linear Algebra
 * Numerical Maths
